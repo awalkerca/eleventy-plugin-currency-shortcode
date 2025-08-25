@@ -1,0 +1,33 @@
+{
+  "name": "eleventy-plugin-currency-shortcode",
+  "version": "1.0.0",
+  "description": "An Eleventy plugin that adds a currency shortcode for displaying currency conversions with tooltips",
+  "main": "index.js",
+  "type": "module",
+  "keywords": [
+    "eleventy",
+    "11ty",
+    "plugin",
+    "currency",
+    "shortcode",
+    "conversion",
+    "travel",
+    "finance"
+  ],
+  "author": "Andrew Walker",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/awalkerca/eleventy-plugin-currency-shortcode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/awalkerca/eleventy-plugin-currency-shortcode/issues"
+  },
+  "homepage": "https://github.com/awalkerca/eleventy-plugin-currency-shortcode#readme",
+  "peerDependencies": {
+    "@11ty/eleventy": ">=3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
